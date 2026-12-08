@@ -1,9 +1,9 @@
 # MMRI-ESG-Banking
 
-Research data and reproducibility materials for **"[PAPER TITLE]"**.
+Research data and reproducibility materials for **"Quantifying ESG Materiality Misalignment Risk using Large Language Models: Implications for Decision-Making in Commercial Banking"**.
 
-> **Under review.** Author and venue details are withheld while the manuscript
-> is under double-anonymized review, and will be completed on publication.
+> **Accepted** for publication in *Technological Forecasting and Social Change* (2026).
+> Mingqin Yu, Fethi Tan, Fethi A. Rabhi and Allen Hsiao. The article DOI will be added on publication.
 
 **Project page → https://inspiring-ming.github.io/Quantifying-Materiality-Misalignment-Risk-/**
 
@@ -28,7 +28,7 @@ banks (ANZ, CBA, NAB, Westpac), 2021–2025, scored against 6 SASB FN-CB topics 
 
 ## Citation
 
-> [AUTHORS] ([YEAR]). *[PAPER TITLE]*. DOI: [ARTICLE DOI]
+> Yu, M., Tan, F., Rabhi, F. A., & Hsiao, A. (2026). *Quantifying ESG Materiality Misalignment Risk using Large Language Models: Implications for Decision-Making in Commercial Banking*. Technological Forecasting and Social Change. DOI: to be added on publication.
 
 Archived release of this repository: **DOI [ZENODO DOI]**
 
